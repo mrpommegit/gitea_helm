@@ -3,6 +3,7 @@ vault:
     image:
       repository: hashicorp/vault
       tag: "1.21.14"
+    updateStrategyType: RollingUpdate
     ha:
       enabled: false
     dataStorage:
