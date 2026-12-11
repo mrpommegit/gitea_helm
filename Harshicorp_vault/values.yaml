@@ -2,7 +2,7 @@ vault:
   server:
     image:
       repository: hashicorp/vault
-      tag: "1.21.14"
+      tag: "1.21.4"
     updateStrategyType: RollingUpdate
     ha:
       enabled: false
