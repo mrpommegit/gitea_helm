@@ -1,5 +1,8 @@
 vault:
   server:
+    image:
+      repository: hashicorp/vault
+      tag: "1.21.14"
     ha:
       enabled: false
     dataStorage:
